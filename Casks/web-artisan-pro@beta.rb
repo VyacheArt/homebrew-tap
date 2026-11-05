@@ -1,9 +1,9 @@
 cask "web-artisan-pro@beta" do
   arch arm: "arm64", intel: "x64"
 
-  version "2.0.0-beta.10"
-  sha256 arm:   "643a12245a6613ceafac5bfd2cece392f8f45c27f071b23f76206de0062985b9",
-         intel: "fe071cae80f6ab41f9f70b83a57a1afa94cf0b7e29b0481f955b8c254a92cdcf"
+  version "2.1.0-beta.1"
+  sha256 arm:   "5001b535dac4d9eb01a2ca6d225c26611f173fdd1f5377e6e4ece3e059317d06",
+         intel: "2fe84194a10e65375b2330f9a771c91abde81edd3076c668f3b06aed2fb6c874"
 
   url "https://cdn.web-artisan.pro/releases/#{version}/web-artisan-pro-#{version}-macos-#{arch}.dmg"
   name "Web Artisan Pro"
@@ -12,7 +12,7 @@ cask "web-artisan-pro@beta" do
 
   auto_updates true
   conflicts_with cask: "web-artisan-pro"
-  depends_on :macos
+  depends_on macos: :ventura
 
   app "Web Artisan Pro.app"
 
